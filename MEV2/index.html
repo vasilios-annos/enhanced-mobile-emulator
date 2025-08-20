@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+[Previous code remains the same until the rotation-button CSS]
+
+        .rotation-button {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            cursor: pointer;
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+            animation: bounceIn 0.5s ease-out;
+        }
+
+        .rotation-button:hover {
+            transform: rotate(90deg); /* Changed from 180deg to 90deg */
+            background: var(--secondary-color);
+        }
+
+        .frame-container {
+            position: relative;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #2d3748, #1a202c);
+            border-radius: 40px;
+            padding: 20px;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 
+                0 0 0 2px rgba(255,255,255,0.1),
+                0 8px 20px rgba(0,0,0,0.2);
+            transform-origin: center center; /* Added to ensure proper rotation */
+        }
+
+        .frame-container.landscape {
+            transform: rotate(90deg); /* Changed from 180deg to 90deg */
+        }
+
+[Rest of the previous code remains the same]
